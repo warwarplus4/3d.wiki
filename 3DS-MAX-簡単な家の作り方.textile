@@ -1,11 +1,7 @@
-**簡単な家の作り方
-***
-
-
-
-
-aaaa
-
+*
+ *
+ *
+ * 
 
 TEST 1
 <a href="http://imgur.com/UcPlWtn"><img src="http://i.imgur.com/UcPlWtn.png" title="source: imgur.com" /></a>
