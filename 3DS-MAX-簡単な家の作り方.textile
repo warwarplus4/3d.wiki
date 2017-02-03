@@ -7,7 +7,7 @@
 
 ***
 
-２．面の押し出しで家の基本を作る
+*２．面の押し出しで家の基本を作る*
 
 <a href="http://imgur.com/pSUdd6V"><img src="http://i.imgur.com/pSUdd6V.png" title="source: imgur.com" /></a>
 編集で面を選んで、その下に見える押し出しを選択
@@ -20,11 +20,36 @@
 
 ***
 
-３．
+*３．上部を拡大し屋根の張り出しを作る*
 
-TEST 1
+<a href="http://imgur.com/GRrvm2g"><img src="http://i.imgur.com/GRrvm2g.png" title="source: imgur.com" /></a>
+最上面とその下の段の頂点を選び、スケールで適当な大きさに拡大
+
+<a href="http://imgur.com/bkEMV1P"><img src="http://i.imgur.com/bkEMV1P.png" title="source: imgur.com" /></a>
+最上面の下の２段ある頂点を全て選ぶ
+
+<a href="http://imgur.com/mykgydU"><img src="http://i.imgur.com/mykgydU.png" title="source: imgur.com" /></a>
+Z軸で揃え、すべて平坦にする
+
+<a href="http://imgur.com/CYdED5p"><img src="http://i.imgur.com/CYdED5p.png" title="source: imgur.com" /></a>
+屋根の張り出しの部分が出来あがる
+
+***
+
+*屋根の角度出し*
+
+<a href="http://imgur.com/e2YEfot"><img src="http://i.imgur.com/e2YEfot.png" title="source: imgur.com" /></a>
+最上面にある隣り合った２つの頂点を選び、集約で１つの頂点にする
+
+<a href="http://imgur.com/2Z0KAow"><img src="http://i.imgur.com/2Z0KAow.png" title="source: imgur.com" /></a>
+もう片方も同じように集約
+
+***
+
+*完成*
+<a href="http://imgur.com/sUS5zMI"><img src="http://i.imgur.com/sUS5zMI.png" title="source: imgur.com" /></a>
+張り出しのある簡単な家のモデル完成
+
 <a href="http://imgur.com/UcPlWtn"><img src="http://i.imgur.com/UcPlWtn.png" title="source: imgur.com" /></a>
-
-TEST2
 <a href="http://imgur.com/tKaST3X"><img src="http://i.imgur.com/tKaST3X.png" title="source: imgur.com" /></a>
-
+応用で様々な形の屋根の家を作ることができる
