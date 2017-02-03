@@ -1,6 +1,6 @@
 １．ボックスから作る
-<a href="http://imgur.com/PLw93uv"><img src="http://i.imgur.com/PLw93uv.png" title="source: imgur.com" /></a>
-<a href="http://imgur.com/mhZB2jV"><img src="http://i.imgur.com/mhZB2jV.png" title="source: imgur.com" /></a>
+<a href="http://imgur.com/PLw93uv"><img src="http://i.imgur.com/PLw93uv.png" title="source: imgur.com" align="left" /></a>
+<a href="http://imgur.com/mhZB2jV"><img src="http://i.imgur.com/mhZB2jV.png" title="source: imgur.com" align="right" /></a>
 適当な大きさの箱を作り、編集可能ポリゴンに変換
 
 ***
