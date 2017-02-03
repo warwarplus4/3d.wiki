@@ -36,7 +36,7 @@ Z軸で揃え、選んだ頂点のある面を平坦にする
 
 ***
 
-*屋根の角度出し*
+*４．屋根の角度出し*
 
 <a href="http://imgur.com/e2YEfot"><img src="http://i.imgur.com/e2YEfot.png" title="source: imgur.com" /></a>
 最上面にある隣り合った２つの頂点を選び、集約で１つの頂点にする
@@ -46,7 +46,7 @@ Z軸で揃え、選んだ頂点のある面を平坦にする
 
 ***
 
-*完成*
+*５．完成*
 <a href="http://imgur.com/sUS5zMI"><img src="http://i.imgur.com/sUS5zMI.png" title="source: imgur.com" /></a>
 てっぺんの２つの頂点を適当な高さに持ち上げ、張り出しのある簡単な家のモデル完成
 
