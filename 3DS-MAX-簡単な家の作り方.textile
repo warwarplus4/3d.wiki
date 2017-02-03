@@ -1,14 +1,14 @@
 １．ボックスから作る
-<a href="http://imgur.com/PLw93uv"><img src="http://i.imgur.com/PLw93uv.png" title="source: imgur.com" align="right" /></a>
+<a href="http://imgur.com/PLw93uv"><img src="http://i.imgur.com/PLw93uv.png" title="source: imgur.com" align="left" /></a>
 適当な大きさの箱を作り、編集可能ポリゴンに変換
-<a href="http://imgur.com/mhZB2jV"><img src="http://i.imgur.com/mhZB2jV.png" title="source: imgur.com" align="right" /></a>
+<a href="http://imgur.com/mhZB2jV"><img src="http://i.imgur.com/mhZB2jV.png" title="source: imgur.com" align="left" /></a>
 
 ***
 
 ２．面の押し出しで家の基本を作る
-<a href="http://imgur.com/pSUdd6V"><img src="http://i.imgur.com/pSUdd6V.png" title="source: imgur.com" align="right" /></a>
+<a href="http://imgur.com/pSUdd6V"><img src="http://i.imgur.com/pSUdd6V.png" title="source: imgur.com" align="left" /></a>
 編集で面を選んで、その下に見える押し出しを選択
-<a href="http://imgur.com/a3nFkQa"><img src="http://i.imgur.com/a3nFkQa.png" title="source: imgur.com" align="right" /></a>
+<a href="http://imgur.com/a3nFkQa"><img src="http://i.imgur.com/a3nFkQa.png" title="source: imgur.com" align="left" /></a>
 ボックスの上面を２度（張り出しを作るなら３度）押し出し
 
 ***
