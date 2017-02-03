@@ -29,7 +29,7 @@
 最上面の下の２段ある頂点を全て選ぶ
 
 <a href="http://imgur.com/mykgydU"><img src="http://i.imgur.com/mykgydU.png" title="source: imgur.com" /></a>
-Z軸で揃え、すべて平坦にする
+Z軸で揃え、選んだ頂点のある面を平坦にする
 
 <a href="http://imgur.com/CYdED5p"><img src="http://i.imgur.com/CYdED5p.png" title="source: imgur.com" /></a>
 屋根の張り出しの部分が出来あがる
@@ -48,7 +48,7 @@ Z軸で揃え、すべて平坦にする
 
 *完成*
 <a href="http://imgur.com/sUS5zMI"><img src="http://i.imgur.com/sUS5zMI.png" title="source: imgur.com" /></a>
-張り出しのある簡単な家のモデル完成
+てっぺんの２つの頂点を適当な高さに持ち上げ、張り出しのある簡単な家のモデル完成
 
 <a href="http://imgur.com/UcPlWtn"><img src="http://i.imgur.com/UcPlWtn.png" title="source: imgur.com" /></a>
 <a href="http://imgur.com/tKaST3X"><img src="http://i.imgur.com/tKaST3X.png" title="source: imgur.com" /></a>
